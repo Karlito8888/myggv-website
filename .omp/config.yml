@@ -4,31 +4,12 @@
 # so add a family here before relying on it. Global filters apply first.
 skills:
   includeSkills:
-    - llms-txt
-    - ponytail*
-    - rapport-html
-    - graphify
-    - grilling
-    - diagnosing-bugs
-    - research
-    - find-docs
-    - find-skills
-    - icones
-    - excalidraw-diagram
-    - playwright-cli
-    - crawl4ai
-    - tdd
-    - writing-for-agents
-    - wizard
-    - code-review
-    - codebase-design
-    - domain-modeling
-    - prototype
-    - cloudflare
-    - wrangler
-    - cf-cli
-    - workers-best-practices
-    - web-perf
-    - web-design-guidelines
-    - frontend-design
-    - emil-design-eng
+  - diagnosing-bugs
+  - find-docs
+  - frontend-design
+  - graphify
+  - llms-txt
+  - ponytail*
+  - rapport-html
+  - web-design-guidelines
+  - web-perf
