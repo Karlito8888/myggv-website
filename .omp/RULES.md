@@ -5,10 +5,10 @@ Commands, deployment and site specifics are in the root `AGENTS.md`, which subag
 receive: read it by path.
 
 - **`public/` is the site root**: every file in it is published, nothing outside it is. A new
-  served file goes in `public/` at the path it must answer on; `AGENTS.md`, `.github/`,
-  `.omp/`, `.archon/` stay at the repository root.
-- **Deploy `public/` only** (`pages deploy public`): deploying `.` published dotfiles, `.md`
-  files and the `package.json` that `wrangler-action` writes.
+  served file goes in `public/` at the path it must answer on; `AGENTS.md`, `.omp/`,
+  `.archon/` stay at the repository root.
+- **Deploy `public/` only** (`pages deploy public`): deploying `.` would publish dotfiles and
+  `.md` files.
 - **Store-declared URLs never move.** `privacy-policy.html`, `child-safety.html`,
   `gps-privacy-policy.html` and `gps-support.html` are declared in App Store Connect and
   Google Play: check both consoles before renaming or moving one.

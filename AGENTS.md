@@ -10,8 +10,10 @@ Read `~/.omp/agent/bank/myggv-website-repo.md` for project identity and structur
 
 ## Deployment
 
-- `.github/workflows/deploy.yml` publishes `public/` to Cloudflare Pages on every push to `main`
-  (`wrangler-action@v4`, Wrangler pinned by `wranglerVersion`, `pages deploy public`).
+- `scripts/deploy.sh` publishes `public/` to Cloudflare Pages from a detached worktree of `origin/main`
+  (`vpx wrangler@4.166.0 pages deploy public --project-name=myggv --branch=main --commit-dirty=true`,
+  account `18c8ae8a5d2ecced60a363bba044c702`). Needs `MYGGV_PAGES_CLOUDFLARE_API_TOKEN` (Pages:Edit)
+  in `~/.config/omp-secrets.env`; nothing deploys on push.
 - The custom domains `myggv.com`, `www.myggv.com` and `links.myggv.com` are attached to the Pages
   project `myggv` in the Cloudflare dashboard. GitHub Pages is disabled on this repository.
 
